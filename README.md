@@ -1,10 +1,34 @@
 # CareCommand
 
+## Project Status
+
 > **AI-assisted care coordination designed to reduce friction, organize complex healthcare information, and support better medical decisions.**
+**Independent Healthcare Workflow Prototype | Interactive Demonstration**
+> 
 
-CareCommand is a healthcare workflow platform built to help caregivers manage fragmented medical information, reduce cognitive load, and confidently navigate complex care journeys.
+CareCommand is an early-stage interactive prototype developed using Lovable to demonstrate centralized healthcare coordination and caregiver administrative workflows.
 
-Rather than replacing healthcare providers, CareCommand acts as an operational hub—bringing together records, appointments, medications, timelines, insurance communication, and AI-assisted guidance into one structured system.
+The current prototype uses a single fictional patient profile to demonstrate interface design, information organization, and proposed workflow functionality.
+
+## Application Preview
+
+<p align="center">
+  <img src="./CareCommand_Dashboard.png" width="30%" alt="CareCommand caregiver dashboard" />
+  <img src="./CareCommand_Jargon.png" width="30%" alt="CareCommand medical terminology translator" />
+  <img src="./CareCommand_Letters.png" width="30%" alt="CareCommand administrative letter templates" />
+</p>
+
+| Caregiver Dashboard | Jargon Translator | Letter Writer |
+|---|---|---|
+| Centralized care priorities and appointment visibility | Plain-language medical terminology | Standardized administrative document workflows |
+
+*All patient information displayed is fictional and used exclusively for prototype demonstration.*
+
+## Prototype Outcome
+
+Developed an interactive, mobile-oriented prototype translating complex caregiver requirements into structured healthcare coordination workflows.
+
+The current prototype demonstrates interface design and workflow feasibility. Production functionality, clinical validation, security, privacy compliance, and scalability remain outside the current project scope.
 
 ---
 
